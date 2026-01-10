@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Age & Gender Prediction Web App (MobileNetV2)
 
 Production-ready AI web app to predict Gender (Male/Female) and Age Range from an image.
@@ -45,5 +45,4 @@ python infer.py --image path/to.jpg --checkpoint ./checkpoints/best.pt
 - Age ranges (default): [0–10, 11–20, 21–30, 31–40, 41–50, 51–60, 61–80, 81+]
 - You can edit ranges in `src/agegender/labels.py`.
 =======
-# ML_age_gender_prediction
->>>>>>> 32b997af8025de72a9d56288ff8936783af41d6f
+
